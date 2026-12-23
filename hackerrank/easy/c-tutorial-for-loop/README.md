@@ -46,7 +46,7 @@ For each integer $n$ in the inclusive interval $[a, b]$:
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-23T06:15:03.120Z  
+**Submitted:** 2026-12-23T06:21:56.737Z  
 
 ```cpp
 #include <iostream>
@@ -56,41 +56,20 @@ using namespace std;
 int main() {
     int a,b;
     cin>>a>>b;
+    
+    string arr[]={"one","two","three","four","five","six","seven","eight","nine"};
+    
     for(int i=a;i<=b;i++){
-        if(i==1){
-            cout<<"one"<<endl;
-        }
-        else if(i==2){
-            cout<<"two"<<endl;
-        }
-        else if(i==3){
-            cout<<"three"<<endl;
-        }
-        else if(i==4){
-            cout<<"four"<<endl;
-        }
-        else if(i==5){
-            cout<<"five"<<endl;
-        }
-        else if(i==6){
-            cout<<"six"<<endl;
-        }
-        else if(i==7){
-            cout<<"seven"<<endl;
-        }
-        else if(i==8){
-            cout<<"eight"<<endl;
-        }
-        else if(i==9){
-            cout<<"nine"<<endl;
+        if(i<=9){
+            cout<<arr[i-1]<<endl;
         }
         else if(i%2==0){
             cout<<"even"<<endl;
         }
-        else {
+        else{
             cout<<"odd"<<endl;
         }
-    }
+    }   
     return 0;
 }
 
