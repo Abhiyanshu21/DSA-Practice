@@ -46,7 +46,7 @@ Print the $N$ integers of the array in the reverse order, space-separated on a s
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-30T13:29:54.356Z  
+**Submitted:** 2026-12-30T13:32:07.487Z  
 
 ```cpp
 #include<bits/stdc++.h>
@@ -61,9 +61,9 @@ int main(){
         cin>>p[i];
     }
     
-    for(int i=p.size()-1;i>=0;i--){
-        cout<<p[i]<<" ";
-    }
+  reverse(p.begin(),p.end());
+  for(auto k:p)
+  cout<<k<<" ";
 }
 
 ```
