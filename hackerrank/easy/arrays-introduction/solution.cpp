@@ -10,7 +10,7 @@ int main(){
         cin>>p[i];
     }
     
-    for(int i=p.size()-1;i>=0;i--){
-        cout<<p[i]<<" ";
-    }
+  reverse(p.begin(),p.end());
+  for(auto k:p)
+  cout<<k<<" ";
 }
