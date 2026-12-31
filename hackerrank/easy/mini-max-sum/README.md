@@ -40,7 +40,7 @@ $1 \le arr[i] \le 10^9$
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-31T10:11:33.027Z  
+**Submitted:** 2026-12-31T10:11:40.426Z  
 
 ```cpp
 #include<bits/stdc++.h>
@@ -53,8 +53,8 @@ int main(){
         cin>>p[i];
     }
     
-    int min=0;
-    int max=0;
+    long long min=0;
+    long long max=0;
     
     auto t=*max_element(p.begin(),p.end());
     p.erase(find(p.begin(),p.end(),t));
