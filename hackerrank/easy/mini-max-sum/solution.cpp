@@ -8,8 +8,8 @@ int main(){
         cin>>p[i];
     }
     
-    int min=0;
-    int max=0;
+    long long min=0;
+    long long max=0;
     
     auto t=*max_element(p.begin(),p.end());
     p.erase(find(p.begin(),p.end(),t));
